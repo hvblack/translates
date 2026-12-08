@@ -941,12 +941,12 @@ LIES.
 DIAMONDS ARE?
 
 198
-00:14:35,018 --> 00:14:41,220
+00:14:35,018 --> 00:14:39,328
 >> YEAH, BUT I DIDN'T HEAR HER
 BECAUSE THESE SUPER-HAPPY
 
 199
-00:14:41,220 --> 00:14:43,482
+00:14:39,328 --> 00:14:43,482
 1930s BLOND KIDS  WERE INVITING ME TO
 GO SWIMMING.
 
@@ -1769,12 +1769,12 @@ ON AN ERRAND.
 KELLY.
 
 364
-00:23:57,702 --> 00:23:59,334
+00:23:57,702 --> 00:23:59,374
 >> KELLY DOESN'T WANT TO DATE
 YOU.
 
 365
-00:23:59,334 --> 00:24:02,357
+00:23:59,374 --> 00:24:02,357
 >> WHATEVER, SHE'S PROBABLY A
 LESBIAN.
 >> SHE IS
@@ -2198,13 +2198,14 @@ this is gonna be rubbing it
 out like an '80s deejay.
 
 457
-00:31:56,517 --> 00:32:00,775
+00:31:56,517 --> 00:32:01,543
 -Right.
 Uh, but maybe in this next take,
+you don't say
 
 458
-00:32:00,775 --> 00:32:04,450
-you don't say that only a
+00:32:01,543 --> 00:32:04,450
+that only a
 pervert would drink our product.
 
 459
